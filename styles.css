@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*Властивість box-sizing дозволяє задавати розміри блоку.*/
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #ffffff;
+    color: #000000;
+    /*overflow-x: hidden;*/
+}
+
+header{
+    background-color: #5fd6c5;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);/* 0 — по горизонталі, 4px — вниз, 10px — розмиття, rgba — прозорість тіні*/
+    height: 70px;
+}
+.logo {
+    display: inline-block;
+    vertical-align: middle;   /*  вирівнювання по вертикалі */
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px;
+    margin-right:850px; /*відступ між лого та меню*/
+}
+nav {
+    display: inline-block;  /*щоб поставити в рядок із логотипом*/
+    text-align: right;
+    vertical-align:middle;   /*  на рівні з логотипом */
+}
+nav ul li{
+    display: inline-block; /*щоб поставити в рядок меню*/
+    margin-right: 25px;
+}
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px; 
+    padding-left: 20px;
+}
+nav ul {
+    list-style: none; /*прибирає маркер списку*/
+}
+/* --- Головний блок --- */
+section{
+   width: 50%;
+   display: flex; /* властивість, яка перетворює елемент на гнучкий контейнер*/ 
+   align-items: center;  /*властивість для вертикального центрування*/
+   justify-content: space-between; /* вирівнює елементи всередині контейнера так, що перший елемент притискається до початку контейнера, останній – до кінця, */
+   padding: 80px;
+   position: relative;
+}
+.left-block{
+    max-width: 500px;
+}
+.right-block{
+   position: relative;
+   width: 500px;
+   height: 500px;
+
+}
+
+.first-title{
+    font-size: 32px;
+}
+.second-title{
+    font-size: 28px;
+    padding-top: 30px;
+}
+.btn{   
+  display: inline-block;
+  background-color: #9ffcf0;
+  color: #000;
+  border: 1.5px solid #000;
+  border-radius: 999px;
+  padding: 18px 50px;
+  font-size: 20px;
+  text-decoration: none;
+  margin-top: 50px;
+  margin-left: 150px;
+}
+
+.circle {
+    width: 550px;
+    height: 550px;
+    background-color: #9debe0;
+    border-radius: 50%;
+    position: absolute;
+    right: -600px;
+    top:55%;
+    transform: translateY(-50%); /*функція в CSS використовується для зсуву елемента по вертикалі*/
+    filter: blur(45px);
+    z-index: 1;
+}
+img{
+    height: 450px;
+    width: 400px;
+    position: absolute;
+    right: -525px;
+    bottom: 5%;
+    max-width: 400px;
+    z-index: 2;
+     
+}
+
+/*стилі для форми*/
+.container {
+    width: 900px;
+    height: 450px;
+    margin: 50px auto;
+    display: flex;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Ліва частина */
+.left {
+    width: 50%;
+    background: #9ee8dc;
+    text-align: center;
+    padding: 40px;
+}
+
+#img {
+    position:relative;
+    left: 15px;
+    width: 300px;
+    height: 300px;
+    margin-bottom: 20px;
+}
+
+/* Права частина */
+.right {
+    width: 50%;
+    padding: 40px;
+    background-color: #F5F5F5;
+}
+
+.right h2 {
+    margin-bottom: 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #f2f2f2;
+}
+
+input, textarea:focus{
+    outline: none; 
+}
+
+form textarea {
+    height: 120px;
+    resize: none;/*забороняє користувачу змінювати розмір*/
+}
+
+button {
+    background: #7ff0e0;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 120px;
+}
+
+button:hover {
+    background: #5fd6c5;/*при наведенні на кнопку*/
+}
+
+/*Про мене*/
+.about_me{
+    width: 97%;
+    height: 500px;
+    background-color: #dae6e4;
+    border-radius: 40px;
+    margin:20px;
+    padding: 20px
+}
+.my_photo{
+    position: relative;
+    top: 350px;
+    left: -750px;
+  
+}
+#my_photo{
+    width: 300px;
+    height: 300px;
+    border-radius: 40px;
+}
+.title_anketa{
+    margin-left: 40%;
+}
+.text_about_me{
+    position: relative;
+    top: 50px;
+    width: 700px;
+    line-height: 30px;
+    margin-left: 40px;
+}
